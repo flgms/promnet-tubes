@@ -1,0 +1,183 @@
+body {
+  background: #F8FAFC;
+  color: #1F2937;
+  font-family: Inter, sans-serif
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+.btn {
+  font-family: Poppins, sans-serif
+}
+
+main {
+  max-width: 860px
+}
+
+.bar {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 24px;
+  background: #fff;
+  border-bottom: 1px solid #eef0f4
+}
+
+.bar a {
+  color: #1E40AF;
+  text-decoration: none;
+  margin-left: 16px
+}
+
+.btn {
+  border-radius: 12px;
+  padding: 10px 18px
+}
+
+.btn-primer,
+.btn-primer:hover {
+  background: #1E40AF;
+  color: #fff
+}
+
+.btn-aksen,
+.btn-aksen:hover {
+  background: #F97316;
+  color: #1F2937;
+  font-weight: 700
+}
+
+.hero {
+  text-align: center;
+  padding: 48px 0 32px
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: 700
+}
+
+.cari {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: end;
+  background: #fff;
+  padding: 16px;
+  border-radius: 20px;
+  box-shadow: 0 12px 32px rgba(30, 64, 175, .08)
+}
+
+.cari label {
+  flex: 1 1 160px;
+  text-align: left;
+  font-size: 13px;
+  color: #6B7280
+}
+
+.cari input {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-bottom: 2px solid #e5e7eb;
+  padding: 8px 0;
+  font-size: 16px;
+  color: #1F2937
+}
+
+.cari input:focus {
+  outline: 0;
+  border-color: #1E40AF
+}
+
+.kartu {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 16px rgba(31, 41, 55, .06)
+}
+
+.form-control,
+.form-select {
+  border-radius: 12px
+}
+
+.denah {
+  display: grid;
+  grid-template-columns: repeat(2, 48px) 24px repeat(2, 48px);
+  gap: 8px;
+  margin-bottom: 16px
+}
+
+.denah label:nth-child(4n+3) {
+  grid-column: 4
+}
+
+.denah input {
+  position: absolute;
+  opacity: 0
+}
+
+.denah span {
+  display: block;
+  text-align: center;
+  padding: 10px 0;
+  border: 1px solid #1E40AF;
+  border-radius: 10px;
+  cursor: pointer
+}
+
+.denah input:checked+span {
+  background: #F97316
+}
+
+.denah input:disabled+span {
+  background: #D1D5DB;
+  border-color: #D1D5DB;
+  cursor: not-allowed
+}
+
+.denah input:focus-visible+span {
+  outline: 3px solid #1F2937
+}
+
+.kode {
+  letter-spacing: 4px;
+  font-weight: 700
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: #EAB308
+}
+
+.status.lunas {
+  background: #16A34A;
+  color: #fff
+}
+
+@media print {
+
+  .bar,
+  .tombol,
+  form {
+    display: none !important
+  }
+
+  a.tombol {
+    display: none !important
+  }
+
+  .kartu {
+    box-shadow: none;
+    border: 1px dashed #000
+  }
+}
